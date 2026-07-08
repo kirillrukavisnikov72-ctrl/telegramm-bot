@@ -32,7 +32,7 @@ async def buttons(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
     if query.data == "pavlodar":
         await query.edit_message_text(
-            f"🎉 Отлично!\n\nВот ссылка на нашу группу:\n{.https://t.me/Pavlodar1}"
+            f"🎉 Отлично!\n\nВот ссылка на нашу группу:\n{https://t.me/Pavlodar1}"
         )
 
     elif query.data == "other":
